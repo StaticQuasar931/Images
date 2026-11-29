@@ -1,10 +1,31 @@
 // AUTO-GENERATED FILE. DO NOT EDIT BY HAND.
-// Generated: 2026-11-23T01:06:44.956Z
+// Generated: 2026-11-29T02:01:58.262Z
 // Repo: StaticQuasar931/Images@main
 
 const baseCdn = "https://cdn.jsdelivr.net/gh/StaticQuasar931/Images@main/";
 
 const images = [
+  {
+    "file": "banner_kour-io.1280x.85pc.webp",
+    "label": "banner kour io.1280x.85pc",
+    "type": "art",
+    "date": "2026-11-28",
+    "tags": [
+      "art",
+      "banner"
+    ],
+    "alias": "banner-kour-io-1280x-85pc"
+  },
+  {
+    "file": "kourdotio_thumb_images.jpg",
+    "label": "kourdotio thumb images",
+    "type": "game",
+    "date": "2026-11-28",
+    "tags": [
+      "game"
+    ],
+    "alias": "kourdotio-thumb-images"
+  },
   {
     "file": "1x1_NSwitch_PokemonFireRed_UK_image380w.jpg",
     "label": "1x1 NSwitch PokemonFireRed UK image380w",
