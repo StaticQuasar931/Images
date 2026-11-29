@@ -1,10 +1,60 @@
 // AUTO-GENERATED FILE. DO NOT EDIT BY HAND.
-// Generated: 2026-11-29T02:01:58.262Z
+// Generated: 2026-11-29T22:19:29.211Z
 // Repo: StaticQuasar931/Images@main
 
 const baseCdn = "https://cdn.jsdelivr.net/gh/StaticQuasar931/Images@main/";
 
 const images = [
+  {
+    "file": "A_cats-love-cake-2.jpg",
+    "label": "A cats love cake 2",
+    "type": "game",
+    "date": "2026-11-29",
+    "tags": [
+      "game"
+    ],
+    "alias": "a-cats-love-cake-2"
+  },
+  {
+    "file": "B_raft-wars-classic-360.jpg",
+    "label": "B raft wars classic 360",
+    "type": "game",
+    "date": "2026-11-29",
+    "tags": [
+      "game"
+    ],
+    "alias": "b-raft-wars-classic-360"
+  },
+  {
+    "file": "a_raft-wars-logo.png",
+    "label": "a raft wars logo",
+    "type": "logo",
+    "date": "2026-11-29",
+    "tags": [
+      "logo"
+    ],
+    "alias": "a-raft-wars-logo"
+  },
+  {
+    "file": "cat_loves_cake_2_B_.png",
+    "label": "cat loves cake 2 B",
+    "type": "game",
+    "date": "2026-11-29",
+    "tags": [
+      "game"
+    ],
+    "alias": "cat-loves-cake-2-b"
+  },
+  {
+    "file": "cat_loves_cake_2_B_B.png",
+    "label": "cat loves cake 2 B B",
+    "type": "game",
+    "date": "2026-11-29",
+    "tags": [
+      "game"
+    ],
+    "alias": "cat-loves-cake-2-b-b"
+  },
   {
     "file": "banner_kour-io.1280x.85pc.webp",
     "label": "banner kour io.1280x.85pc",
