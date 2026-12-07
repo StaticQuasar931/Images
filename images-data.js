@@ -1,10 +1,71 @@
 // AUTO-GENERATED FILE. DO NOT EDIT BY HAND.
-// Generated: 2026-11-29T22:19:29.211Z
+// Generated: 2026-12-07T01:36:33.739Z
 // Repo: StaticQuasar931/Images@main
 
 const baseCdn = "https://cdn.jsdelivr.net/gh/StaticQuasar931/Images@main/";
 
 const images = [
+  {
+    "file": "SpaceCompanyFavicon.png",
+    "label": "SpaceCompanyFavicon",
+    "type": "icon",
+    "date": "2026-12-06",
+    "tags": [
+      "icon",
+      "favicon"
+    ],
+    "alias": "spacecompanyfavicon"
+  },
+  {
+    "file": "gobble_fancade_thumb_b5F39593BFC59C233.jpg",
+    "label": "gobble fancade thumb b5F39593BFC59C233",
+    "type": "game",
+    "date": "2026-12-06",
+    "tags": [
+      "game"
+    ],
+    "alias": "gobble-fancade-thumb-b5f39593bfc59c233"
+  },
+  {
+    "file": "gobblefancadeunnamed.png",
+    "label": "gobblefancadeunnamed",
+    "type": "game",
+    "date": "2026-12-06",
+    "tags": [
+      "game"
+    ],
+    "alias": "gobblefancadeunnamed"
+  },
+  {
+    "file": "spacecompanyloadingscreen.png",
+    "label": "spacecompanyloadingscreen",
+    "type": "game",
+    "date": "2026-12-06",
+    "tags": [
+      "game"
+    ],
+    "alias": "spacecompanyloadingscreen"
+  },
+  {
+    "file": "stickdefenders.jpg",
+    "label": "stickdefenders",
+    "type": "game",
+    "date": "2026-12-06",
+    "tags": [
+      "game"
+    ],
+    "alias": "stickdefenders"
+  },
+  {
+    "file": "stickdefendersimages.jpg",
+    "label": "stickdefendersimages",
+    "type": "game",
+    "date": "2026-12-06",
+    "tags": [
+      "game"
+    ],
+    "alias": "stickdefendersimages"
+  },
   {
     "file": "A_cats-love-cake-2.jpg",
     "label": "A cats love cake 2",
