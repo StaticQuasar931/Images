@@ -1,10 +1,80 @@
 // AUTO-GENERATED FILE. DO NOT EDIT BY HAND.
-// Generated: 2026-12-07T01:36:33.739Z
+// Generated: 2026-12-13T20:56:26.456Z
 // Repo: StaticQuasar931/Images@main
 
 const baseCdn = "https://cdn.jsdelivr.net/gh/StaticQuasar931/Images@main/";
 
 const images = [
+  {
+    "file": "cuttherope_Holiday_Gift_Icon.webp",
+    "label": "cuttherope Holiday Gift Icon",
+    "type": "icon",
+    "date": "2026-12-13",
+    "tags": [
+      "icon"
+    ],
+    "alias": "cuttherope-holiday-gift-icon"
+  },
+  {
+    "file": "cuttherope_Holiday_Gift_box.webp",
+    "label": "cuttherope Holiday Gift box",
+    "type": "game",
+    "date": "2026-12-13",
+    "tags": [
+      "game"
+    ],
+    "alias": "cuttherope-holiday-gift-box"
+  },
+  {
+    "file": "cuttherope_holidaygift.png",
+    "label": "cuttherope holidaygift",
+    "type": "game",
+    "date": "2026-12-13",
+    "tags": [
+      "game"
+    ],
+    "alias": "cuttherope-holidaygift"
+  },
+  {
+    "file": "idlefootballmanager409-1718390861917.webp",
+    "label": "idlefootballmanager409 1718390861917",
+    "type": "game",
+    "date": "2026-12-13",
+    "tags": [
+      "game"
+    ],
+    "alias": "idlefootballmanager409-1718390861917"
+  },
+  {
+    "file": "idlefootballmanagerjpg.jpg",
+    "label": "idlefootballmanagerjpg",
+    "type": "game",
+    "date": "2026-12-13",
+    "tags": [
+      "game"
+    ],
+    "alias": "idlefootballmanagerjpg"
+  },
+  {
+    "file": "subwaysurfers_winterholiday_b.jpg",
+    "label": "subwaysurfers winterholiday b",
+    "type": "game",
+    "date": "2026-12-13",
+    "tags": [
+      "game"
+    ],
+    "alias": "subwaysurfers-winterholiday-b"
+  },
+  {
+    "file": "winterholidaysubwaysurfers6a1acda2a3d93_1780141474.webp",
+    "label": "winterholidaysubwaysurfers6a1acda2a3d93 1780141474",
+    "type": "game",
+    "date": "2026-12-13",
+    "tags": [
+      "game"
+    ],
+    "alias": "winterholidaysubwaysurfers6a1acda2a3d93-1780141474"
+  },
   {
     "file": "SpaceCompanyFavicon.png",
     "label": "SpaceCompanyFavicon",
