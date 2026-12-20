@@ -1,10 +1,172 @@
 // AUTO-GENERATED FILE. DO NOT EDIT BY HAND.
-// Generated: 2026-12-13T20:56:26.456Z
+// Generated: 2026-12-20T22:21:29.335Z
 // Repo: StaticQuasar931/Images@main
 
 const baseCdn = "https://cdn.jsdelivr.net/gh/StaticQuasar931/Images@main/";
 
 const images = [
+  {
+    "file": "202093_1.webp",
+    "label": "202093 1",
+    "type": "game",
+    "date": "2026-12-20",
+    "tags": [
+      "game"
+    ],
+    "alias": "202093-1"
+  },
+  {
+    "file": "60-second-santa-run-game-icon.png",
+    "label": "60 second santa run game icon",
+    "type": "icon",
+    "date": "2026-12-20",
+    "tags": [
+      "icon"
+    ],
+    "alias": "60-second-santa-run-game-icon"
+  },
+  {
+    "file": "Fancy_Snowboarding.webp",
+    "label": "Fancy Snowboarding",
+    "type": "game",
+    "date": "2026-12-20",
+    "tags": [
+      "game"
+    ],
+    "alias": "fancy-snowboarding"
+  },
+  {
+    "file": "artburritobisonlaunchalibremaxresdefault.jpg",
+    "label": "artburritobisonlaunchalibremaxresdefault",
+    "type": "game",
+    "date": "2026-12-20",
+    "tags": [
+      "game"
+    ],
+    "alias": "artburritobisonlaunchalibremaxresdefault"
+  },
+  {
+    "file": "burritobisonlaunchalibre5e434068409399.Y3JvcCw4NjUsNjc2LDI2Nyw1NQ.png",
+    "label": "burritobisonlaunchalibre5e434068409399.Y3JvcCw4NjUsNjc2LDI2Nyw1NQ",
+    "type": "game",
+    "date": "2026-12-20",
+    "tags": [
+      "game"
+    ],
+    "alias": "burritobisonlaunchalibre5e434068409399-y3jvccw4njusnjc2ldi2nyw1nq"
+  },
+  {
+    "file": "burritobisonlaunchalibre71uaF+NaGmL.png",
+    "label": "burritobisonlaunchalibre71uaF+NaGmL",
+    "type": "game",
+    "date": "2026-12-20",
+    "tags": [
+      "game"
+    ],
+    "alias": "burritobisonlaunchalibre71uaf-nagml"
+  },
+  {
+    "file": "burritobisonlaunchalibreimages.jpg",
+    "label": "burritobisonlaunchalibreimages",
+    "type": "game",
+    "date": "2026-12-20",
+    "tags": [
+      "game"
+    ],
+    "alias": "burritobisonlaunchalibreimages"
+  },
+  {
+    "file": "fancysnowboarding.jpg",
+    "label": "fancysnowboarding",
+    "type": "game",
+    "date": "2026-12-20",
+    "tags": [
+      "game"
+    ],
+    "alias": "fancysnowboarding"
+  },
+  {
+    "file": "fancysnowboardingbimages.jpg",
+    "label": "fancysnowboardingbimages",
+    "type": "game",
+    "date": "2026-12-20",
+    "tags": [
+      "game"
+    ],
+    "alias": "fancysnowboardingbimages"
+  },
+  {
+    "file": "fancysnowboardingcover.webp",
+    "label": "fancysnowboardingcover",
+    "type": "art",
+    "date": "2026-12-20",
+    "tags": [
+      "art",
+      "cover"
+    ],
+    "alias": "fancysnowboardingcover"
+  },
+  {
+    "file": "fancysnowboardingimages.jpg",
+    "label": "fancysnowboardingimages",
+    "type": "game",
+    "date": "2026-12-20",
+    "tags": [
+      "game"
+    ],
+    "alias": "fancysnowboardingimages"
+  },
+  {
+    "file": "santarun71uaF+NaGmL.png",
+    "label": "santarun71uaF+NaGmL",
+    "type": "game",
+    "date": "2026-12-20",
+    "tags": [
+      "game"
+    ],
+    "alias": "santarun71uaf-nagml"
+  },
+  {
+    "file": "santarunHbl71QEO1scM2H-220-165.jpg",
+    "label": "santarunHbl71QEO1scM2H 220 165",
+    "type": "game",
+    "date": "2026-12-20",
+    "tags": [
+      "game"
+    ],
+    "alias": "santarunhbl71qeo1scm2h-220-165"
+  },
+  {
+    "file": "santaruncover.gif",
+    "label": "santaruncover",
+    "type": "art",
+    "date": "2026-12-20",
+    "tags": [
+      "art",
+      "cover"
+    ],
+    "alias": "santaruncover"
+  },
+  {
+    "file": "santarunflash_607659_card.webp",
+    "label": "santarunflash 607659 card",
+    "type": "game",
+    "date": "2026-12-20",
+    "tags": [
+      "game"
+    ],
+    "alias": "santarunflash-607659-card"
+  },
+  {
+    "file": "thickburritobisonlaunchalibreimages.jpg",
+    "label": "thickburritobisonlaunchalibreimages",
+    "type": "game",
+    "date": "2026-12-20",
+    "tags": [
+      "game"
+    ],
+    "alias": "thickburritobisonlaunchalibreimages"
+  },
   {
     "file": "cuttherope_Holiday_Gift_Icon.webp",
     "label": "cuttherope Holiday Gift Icon",
